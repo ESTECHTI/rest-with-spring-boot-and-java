@@ -1,0 +1,70 @@
+{
+  "name": "estech-spring-runner",
+  "displayName": "Estech - Spring Run & Debug Configurator",
+  "description": "A experiência do IntelliJ IDEA, nativamente no VS Code. Sem arquivos .vscode. Sem complicações.",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Debuggers",
+    "Other"
+  ],
+  "icon": "resources/icon.png",
+  "publisher": "estech",
+  "activationEvents": [
+    "workspaceContains:pom.xml"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "estech.openConfigurator",
+        "title": "Estech: Abrir Run & Debug Configurator",
+        "icon": "$(rocket)"
+      },
+      {
+        "command": "estech.runDebug",
+        "title": "Estech: Rodar no Debug (F5)",
+        "icon": "$(play)"
+      },
+      {
+        "command": "estech.importIntelliJ",
+        "title": "Estech: Importar Configurações do IntelliJ (.idea)"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "estech.openConfigurator"
+        },
+        {
+          "command": "estech.runDebug"
+        },
+        {
+          "command": "estech.importIntelliJ"
+        }
+      ]
+    },
+    "debuggers": [
+      {
+        "type": "estech-java",
+        "label": "Estech Java Spring Boot"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "npx @vscode/vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/vscode": "^1.136.0",
+    "@vscode/vsce": "^2.32.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.5.7"
+  }
+}

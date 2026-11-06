@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot - Run and Debug",
+      "request": "launch",
+      "mainClass": "br.com.estechti.Startup",
+      "projectName": "rest-with-spring-boot-and-java",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "classPaths": ["$Runtime"]
+    }
+  ]
+}
