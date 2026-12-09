@@ -18,7 +18,7 @@ import br.com.estechti.data.dto.PersonDTO;
 import br.com.estechti.services.PersonServices;
 
 @RestController
-@RequestMapping("/person")
+@RequestMapping("/api/person/v1")
 public class PersonController {
 
     @Autowired

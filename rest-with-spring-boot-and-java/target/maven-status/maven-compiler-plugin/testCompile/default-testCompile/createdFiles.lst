@@ -1,1 +1,3 @@
 br\com\estechti\Startup.class
+br\com\estechti\unittests\ObjectMapperTests.class
+br\com\estechti\unittests\mapper\mocks\MockPerson.class

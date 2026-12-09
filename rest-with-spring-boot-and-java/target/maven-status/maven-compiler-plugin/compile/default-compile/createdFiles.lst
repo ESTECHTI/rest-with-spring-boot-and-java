@@ -1,1 +1,11 @@
+br\com\estechti\mapper\ObjectMapper.class
+br\com\estechti\repository\PersonRepository.class
+br\com\estechti\services\PersonServices.class
+br\com\estechti\controllers\PersonController.class
+br\com\estechti\exception\handler\CustomEntityResponseHandler.class
 br\com\estechti\Startup.class
+br\com\estechti\model\Person.class
+br\com\estechti\controllers\TestLogController.class
+br\com\estechti\exception\ResourceNotFoundExceptionException.class
+br\com\estechti\data\dto\PersonDTO.class
+br\com\estechti\exception\ExceptionResponse.class
